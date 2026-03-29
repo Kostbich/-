@@ -87,5 +87,10 @@
       "pino-pretty": "^11.0.0",
       "style-loader": "^4.0.0",
       "webpack-cli": "^5.1.4"
-   }
+   },
+   "optionalDependencies": {
+    "sqlite3": "^5.1.7",
+    "@vscode/sqlite3": "^5.1.2"
+  }
 }
+
